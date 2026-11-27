@@ -1,6 +1,3 @@
-/**/
-
-
 .body {
     display: flex;
     flex-direction: column;
@@ -38,4 +35,20 @@
     flex-direction: column;
     gap: 15px;
   }
+}
+.grille_photo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    margin: 20px 100px;
+}
+
+.grille_photo img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    border-radius: 10px;
+    background-color: white;
 }
